@@ -1,0 +1,16 @@
+[
+  {
+    "receivedAt": "2025-10-16T08:57:08.050Z",
+    "vote": {
+      "iv": "rBJK3oItTFmzY5dh",
+      "ciphertext": "2PJ79/LwDH6UVfO+SedQNmNDbfPnnd8PEwdspeYpYF9kOuQiRHeprFd8Eeb0OFA9aQ8OVuDMuitFHnLYdK5qz0Za24dEXyFSl7xfl46CThMtlTtulwMJer8/fdjft9RrIvccytjMVxbLVY/mnW0d3kNLtc43yQONnvDNHS4TfEFxlU4jwho24aC4Y10GSexd2k/XVyDIgeEqWTVAzVw="
+    }
+  },
+  {
+    "receivedAt": "2025-10-16T09:26:17.988Z",
+    "vote": {
+      "iv": "+JlywRWXPL1xFO/v",
+      "ciphertext": "sI2Zf3ODm+4LfjNOL2+RSfKPnQW7W0VCsZYrd0pbKqDYmQu/CHUFT3CF8DAbztZltT7C/agKKg7NUkXsqdvWUSTGAXVjaI3AkHoKvPmrggga9YgcC1xgmXlpfGAj0afpDC/6r4qerCXUalwyIwj7aEmnZKnkpnLGByCbdUalo33VR/NY6ifEqYwm0+QgZpRVzmFDGX2JGW1KqngDLBE451SaV6apMKC062HZr0GDp/QQi61zCSjCqA2gaRHGTduXtw=="
+    }
+  }
+]
