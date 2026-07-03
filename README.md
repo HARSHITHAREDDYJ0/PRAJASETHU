@@ -195,12 +195,4 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 ---
 
-## License
 
-MIT © [HARSHITHAREDDYJ0](https://github.com/HARSHITHAREDDYJ0)
-
----
-
-<div align="center">
-Made with ❤️ for Digital India
-</div>
